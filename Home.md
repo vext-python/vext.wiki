@@ -11,11 +11,12 @@ pyaudio
 
 Graphics
 --------
-[pyformex](http://pyformex.org/)
+[pyformex](http://pyformex.org/)  "No module named commands"
 
 
 GUI
 ---
 
 gtk2
+
 py.gi
