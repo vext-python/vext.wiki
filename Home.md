@@ -17,6 +17,10 @@ Graphics
 GUI
 ---
 
-gtk2
+pygtk - vext.pygtk
 
-py.gi
+py.gi - vext.gi
+
+qt4 - vext.qt4
+
+wx - vext.wx
